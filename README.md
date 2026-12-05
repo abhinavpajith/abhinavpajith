@@ -8,7 +8,7 @@ Currently exploring **AI/ML, Generative AI and RAG**, while working with automat
 
 I also have a habit of picking up problems that make me go, *"Wait, shouldn't there be a better way to do this?"* 
 
-One of them is **Payment Reconciliation**. A few more investigations are underway. They'll be public soon! 🚀
+One of them is **Payment Reconciliation**. A few more investigations are underway. They'll be public soon! 
 
 ### A little about me
 
